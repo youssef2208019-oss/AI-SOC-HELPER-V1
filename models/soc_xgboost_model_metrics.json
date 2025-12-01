@@ -1,0 +1,140 @@
+{
+  "accuracy": 0.2064,
+  "precision": 0.20666453172249394,
+  "recall": 0.2064,
+  "f1_score": 0.2058663503558074,
+  "timestamp": "2025-11-30T18:52:00.467558",
+  "test_samples": 20000,
+  "confusion_matrix": [
+    [
+      749,
+      732,
+      749,
+      764,
+      631,
+      0
+    ],
+    [
+      740,
+      793,
+      826,
+      829,
+      739,
+      175
+    ],
+    [
+      767,
+      820,
+      791,
+      847,
+      727,
+      176
+    ],
+    [
+      752,
+      764,
+      805,
+      837,
+      737,
+      204
+    ],
+    [
+      617,
+      649,
+      698,
+      612,
+      783,
+      183
+    ],
+    [
+      0,
+      70,
+      112,
+      51,
+      96,
+      175
+    ]
+  ],
+  "feature_importance": [
+    {
+      "feature": "has_signature",
+      "importance": 0.3088327944278717
+    },
+    {
+      "feature": "has_alert_type",
+      "importance": 0.29692578315734863
+    },
+    {
+      "feature": "mac_address_missing",
+      "importance": 0.18473365902900696
+    },
+    {
+      "feature": "action_encoded",
+      "importance": 0.02281022258102894
+    },
+    {
+      "feature": "has_src_ip",
+      "importance": 0.008981508202850819
+    },
+    {
+      "feature": "event_type_encoded",
+      "importance": 0.008336876519024372
+    },
+    {
+      "feature": "process_id_missing",
+      "importance": 0.007603086996823549
+    },
+    {
+      "feature": "event_type_frequency",
+      "importance": 0.007132053840905428
+    },
+    {
+      "feature": "parent_process_missing",
+      "importance": 0.0068823713809251785
+    },
+    {
+      "feature": "bytes_per_sec",
+      "importance": 0.0068490346893668175
+    },
+    {
+      "feature": "bytes_filled",
+      "importance": 0.006810098886489868
+    },
+    {
+      "feature": "dst_port_filled",
+      "importance": 0.0066637615673244
+    },
+    {
+      "feature": "cloud_service_encoded",
+      "importance": 0.006659145001322031
+    },
+    {
+      "feature": "duration_filled",
+      "importance": 0.006629427429288626
+    },
+    {
+      "feature": "src_port_filled",
+      "importance": 0.00656174635514617
+    },
+    {
+      "feature": "has_src_port",
+      "importance": 0.006526426877826452
+    },
+    {
+      "feature": "device_type_encoded",
+      "importance": 0.0064866552129387856
+    },
+    {
+      "feature": "user_frequency",
+      "importance": 0.0064097982831299305
+    },
+    {
+      "feature": "protocol_encoded",
+      "importance": 0.006375328171998262
+    },
+    {
+      "feature": "baseline_deviation",
+      "importance": 0.006333969067782164
+    }
+  ]
+}
